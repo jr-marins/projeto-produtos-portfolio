@@ -23,7 +23,7 @@ Listagem, consulta e gerenciamento dos produtos cadastrados.
 ### Pesquisa e filtros
 
 Interface de consulta dinâmica para facilitar a localização e filtragem dos produtos.
-![Pesquisa Dinamica](sceenshots/buscaFiltro.jpeg)
+![Pesquisa Dinamica](https://github.com/jr-marins/projeto-produtos-portfolio/blob/main/screenshots/buscaFiltro.jpeg)
 
 ### Movimentações de estoque
 
