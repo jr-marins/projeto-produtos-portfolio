@@ -40,7 +40,7 @@ Cadastro e consulta de fornecedores, com controle de situação cadastral.
 ### Recebimento de mercadorias
 
 Registro de recebimentos vinculados aos fornecedores, com possibilidade de incluir vários produtos em uma mesma operação e atualizar o estoque de forma integrada.
-![Recebimento](recebimentos.png)
+![Recebimento](screenshots/recebimentos.png)
 
 <!-- Adicione aqui a captura de tela da funcionalidade de recebimentos -->
 
